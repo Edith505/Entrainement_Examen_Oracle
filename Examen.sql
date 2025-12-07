@@ -1,2 +1,4 @@
 CREATE USER OraclesSampleDatabase IDENTIFIED BY OsdBDAut2025;
 GRANT ALL PRIVILEGES TO OraclesSampleDatabase;
+
+
